@@ -10,6 +10,4 @@
 
 **Установка:** получить официальный SDK Renga, выполнить `PREPARE_SDK.ps1`, собрать Visual Studio Release/x64, перенести всю папку `_build\FireCalc` в Plugins. Подробности в `docs/INSTALL_RU.md`.
 
-> **Данный GitHub source-release не содержит скомпилированного Windows-плагина.** Не отмечайте «готовый бинарный релиз», пока он не будет построен, установлен и проверен отдельно.
-
 Автор: **`kartashov_ma` © 2026** · Лицензия: **All rights reserved**.
